@@ -1,0 +1,6 @@
+{
+  "name": "Ultimate AI Architecture Atlas",
+  "description": "Interactive architecture explorer and Genie 4 playable worlds studio for the unified quantum-enhanced, multimodal, self-adapting Ultimate AI Assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
